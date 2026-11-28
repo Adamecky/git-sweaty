@@ -3455,6 +3455,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21133550143",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 9,
+      "name": "Poranne bieganie",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21150453041",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 9,
+      "name": "Parkrun Warszawa-Br\u00f3dno #573",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21151185647",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -5782,6 +5800,16 @@
           "distance": 10253.0,
           "elevation_gain": 10.0,
           "moving_time": 3378.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21150453041",
+            "21151185647"
+          ],
+          "count": 2,
+          "distance": 13521.0,
+          "elevation_gain": 7.0,
+          "moving_time": 4138.0
         }
       },
       "Walk": {
@@ -6403,7 +6431,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:11:11.531461+00:00",
+  "generated_at": "2026-11-28T22:00:21.125212+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/117723693",
   "repo": "Adamecky/git-sweaty",

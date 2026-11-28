@@ -4990,5 +4990,31 @@
     "start_date_local": "2026-11-26T16:23:39Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 1336.0,
+    "elevation_gain": 0.0,
+    "id": "21150453041",
+    "moving_time": 495.0,
+    "name": "Poranne bieganie",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T09:07:27Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 12185.0,
+    "elevation_gain": 7.0,
+    "id": "21151185647",
+    "moving_time": 3643.0,
+    "name": "Parkrun Warszawa-Br\u00f3dno #573",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T09:24:24Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
