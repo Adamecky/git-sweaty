@@ -5016,5 +5016,18 @@
     "start_date_local": "2026-11-28T09:24:24Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 12072.2,
+    "elevation_gain": 26.0,
+    "id": "21162373119",
+    "moving_time": 3842.0,
+    "name": "Za ciep\u0142o na takie bieganie",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-29T08:54:15Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
