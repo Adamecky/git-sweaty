@@ -5029,5 +5029,31 @@
     "start_date_local": "2026-11-29T08:54:15Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 10150.7,
+    "elevation_gain": 5.0,
+    "id": "21190149437",
+    "moving_time": 3190.0,
+    "name": "Popo\u0142udniowe bieganie",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-01T15:23:20Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21190682595",
+    "moving_time": 641.0,
+    "name": "Popo\u0142udniowa fizjoterapia",
+    "raw_activity_type": "Workout",
+    "raw_type": "PhysicalTherapy",
+    "start_date_local": "2026-12-01T17:02:10Z",
+    "type": "PhysicalTherapy",
+    "year": 2026
   }
 ]
