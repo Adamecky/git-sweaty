@@ -5081,5 +5081,18 @@
     "start_date_local": "2026-12-05T18:27:34Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 6125.7,
+    "elevation_gain": 17.0,
+    "id": "21270185172",
+    "moving_time": 1978.0,
+    "name": "Poranne bieganie",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-08T09:36:34Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
