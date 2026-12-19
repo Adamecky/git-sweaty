@@ -5094,5 +5094,31 @@
     "start_date_local": "2026-12-08T09:36:34Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 8739.1,
+    "elevation_gain": 7.0,
+    "id": "21396177212",
+    "moving_time": 5960.0,
+    "name": "Parkrun Warszawa-Br\u00f3dno #576",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-19T08:58:01Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 2806.9,
+    "elevation_gain": 19.0,
+    "id": "21397910527",
+    "moving_time": 2289.0,
+    "name": "Spacer w porze lunchu",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-19T12:29:23Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
