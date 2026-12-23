@@ -5133,5 +5133,18 @@
     "start_date_local": "2026-12-20T09:35:02Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 7043.5,
+    "elevation_gain": 11.0,
+    "id": "21443889865",
+    "moving_time": 5472.0,
+    "name": "Spacer w porze lunchu",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-23T12:24:12Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
