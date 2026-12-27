@@ -3563,6 +3563,15 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21443889865",
       "year": 2026
+    },
+    {
+      "date": "2026-12-27",
+      "hour": 13,
+      "name": "Popo\u0142udniowy spacer",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21487590817",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -6507,6 +6516,15 @@
           "distance": 7043.5,
           "elevation_gain": 11.0,
           "moving_time": 5472.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "21487590817"
+          ],
+          "count": 1,
+          "distance": 6757.4,
+          "elevation_gain": 43.0,
+          "moving_time": 6747.0
         }
       },
       "WeightTraining": {
@@ -6605,7 +6623,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T19:15:38.380969+00:00",
+  "generated_at": "2026-12-27T19:23:46.009635+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/117723693",
   "repo": "Adamecky/git-sweaty",
